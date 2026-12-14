@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Christian Badillo</h1>
 
 <h3 align="center">
@@ -276,4 +275,3 @@ I'm interested in exchanging ideas, collaborating on technical projects, and exp
 <p align="center">
   <i>Building models, understanding data, and engineering solutions.</i>
 </p>
-```
